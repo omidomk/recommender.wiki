@@ -14,4 +14,8 @@
 
 ### Action points
  - Fix batch scorer code
- - Etc...
+ - category mapping(for some category abbrevations we dont have complete name in category.py mapping)why?
+ - update mapping of fields in toy-indexer
+ - add log of returned documents(we dont want to show repetitive results to user)
+ - 
+
