@@ -1,17 +1,53 @@
 c+GAN: Complementary Fashion Item Recommendation
+
 https://arxiv.org/pdf/1906.05596.pdf
 
+
+SeqGAN: Sequence Generative Adversarial Nets with Policy Gradient
+
+https://arxiv.org/abs/1609.05473
+
+
 An Analysis of Approaches Taken in the ACM RecSys Challenge2018 for Automatic Music Playlist Continuation
+
 https://arxiv.org/pdf/1810.01520.pdf
 
+
 Recurrent Knowledge Graph Embedding for Effective Recommendation
+
 https://dl.acm.org/citation.cfm?id=3240361
 
-Why I like it: Multi-task Learning for Recommendation and
-Explanation
+
+Why I like it: Multi-task Learning for Recommendation and Explanation
+
 https://dl.acm.org/citation.cfm?id=3240365
 
-Great Explanations: Opinionated Explanations
-for Recommendations
+
+Great Explanations: Opinionated Explanations for Recommendations
+
 https://link.springer.com/chapter/10.1007/978-3-319-24586-7_17
 
+
+Recurrent Neural Networks with Top-k Gains for Session-based Recommendations
+
+https://dl.acm.org/citation.cfm?id=3271761
+
+
+Joint Deep Modeling of Users and Items Using Reviews for Recommendation
+
+https://dl.acm.org/citation.cfm?id=3018665
+
+
+Collaborative Filtering and Deep Learning Based Hybrid Recommendation for Cold Start Problem
+
+https://ieeexplore.ieee.org/document/7588947
+
+
+A Survey and Critique of Deep Learning on Recommender Systems
+
+https://pdfs.semanticscholar.org/75af/e571d26f281e7e75dd2b39a6d3d6118fb36b.pdf
+
+
+Deep Learning Based Recommender System: A Survey and New Perspectives
+
+https://dl.acm.org/citation.cfm?id=3285029
