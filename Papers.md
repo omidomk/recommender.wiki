@@ -51,3 +51,7 @@ https://pdfs.semanticscholar.org/75af/e571d26f281e7e75dd2b39a6d3d6118fb36b.pdf
 Deep Learning Based Recommender System: A Survey and New Perspectives
 
 https://dl.acm.org/citation.cfm?id=3285029
+
+Research-paper recommender systems: a literature survey
+
+https://link.springer.com/article/10.1007/s00799-015-0156-0
