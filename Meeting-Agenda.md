@@ -1,10 +1,12 @@
 # Minutes 2019-06-27
 
 ### Agenda
-- 
+- we talked about previous Action Points
 
 ### Action points
-- 
+- Code cleaning 
+- connecting category scraper to category dictionary
+- finding a recommender system that is difficult to explain
 -----------------------
 # Minutes 2019-06-20
 
