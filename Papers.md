@@ -1,3 +1,19 @@
+## important
+3D Convolutional Networks for Session-based Recommendationwith Content Features
+
+https://dl.acm.org/citation.cfm?id=3109900
+
+RecSys '17
+
+
+
+Hierarchical Temporal Convolutional Networks for Dynamic Recommender Systems
+
+https://dl.acm.org/citation.cfm?id=3308558.3313747
+
+WWW '19
+
+## all
 c+GAN: Complementary Fashion Item Recommendation
 
 https://arxiv.org/pdf/1906.05596.pdf
