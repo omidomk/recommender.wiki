@@ -1,3 +1,7 @@
+## new feature
+Applying recommender systems in collaboration environments
+
+https://dl.acm.org/citation.cfm?id=2828640.2828775
 ## important
 3D Convolutional Networks for Session-based Recommendation with Content Features[RecSys '17][content-coldstart-{one session}]
 
