@@ -1,17 +1,25 @@
 ## important
-3D Convolutional Networks for Session-based Recommendationwith Content Features
+3D Convolutional Networks for Session-based Recommendation with Content Features[RecSys '17][content-coldstart-{one session}]
 
 https://dl.acm.org/citation.cfm?id=3109900
 
-RecSys '17
 
 
 
-Hierarchical Temporal Convolutional Networks for Dynamic Recommender Systems
+Personalized Top-N Sequential Recommendation via Convolutional Sequence Embedding [WSDM 2018][in page2 we can introduce another type-{coldstart}]
+
+https://dl.acm.org/citation.cfm?id=3159656
+
+code : https://github.com/graytowne/caser_pytorch [Pytorch]
+
+
+
+
+Hierarchical Temporal Convolutional Networks for Dynamic Recommender Systems[WWW '19][multisession-performane-{rerank}]
 
 https://dl.acm.org/citation.cfm?id=3308558.3313747
 
-WWW '19
+
 
 ## all
 c+GAN: Complementary Fashion Item Recommendation
