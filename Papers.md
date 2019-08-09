@@ -1,3 +1,11 @@
+Sequential Recommendation with User Memory Networks
+
+yongfeng.me/attach/sequential-rec-memory-network-wsdm18.pdf
+
+page 1
+
+Existing recommendation algorithms – including both shallow and deep approaches usually embed a user’s historical records into a single latent vector/representation, which may have lost the per item- or feature-level correlations between a user’s historical records and future interests.
+
 ## new feature
 Applying recommender systems in collaboration environments
 
