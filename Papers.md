@@ -1,3 +1,8 @@
+##dataset
+https://www.scss.tcd.ie/joeran.beel/blog/2018/07/18/rard-ii-the-2nd-related-article-recommendation-dataset-preprint/
+https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/AT4MNE
+
+##explainable history
 Sequential Recommendation with User Memory Networks
 
 yongfeng.me/attach/sequential-rec-memory-network-wsdm18.pdf
